@@ -48,13 +48,9 @@ function App() {
                   uniques en tant qu’artisan bijoutière joaillière. Diplômée de
                   la Wild Code School, j’ai récemment validé le titre
                   professionnel RNCP « Développeuse Web et Web Mobile » (Bac+2)
-                  et désormais je suis à la recherche d’une entreprise d’accueil
-                  pour une alternance en tant que développeur, à partir
-                  d’octobre, dans le cadre de ma formation au CESI de Bordeaux
-                  dans laquelle j'ai été admise, le bachelor concepteur
-                  développeur d'applications (bac+3). Celle-ci se déroule selon
-                  un rythme d'une semaine à l’école et trois semaines en
-                  entreprise et pour une durée d'un an.
+                  et désormais je suis une formation de concepteur développeur
+                  Java/Python au sein de l'académie FMS
+                  (FacultiesMultiServices).
                   <br />
                   <br />
                   Entre artisanat et développement web, j’ai appris à allier
