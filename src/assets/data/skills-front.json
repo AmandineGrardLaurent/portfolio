@@ -1,22 +1,26 @@
 [
   {
-    "src": "https://icongr.am/devicon/typescript-original.svg?size=128&color=currentColor",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
     "alt": "logo typescript"
   },
   {
-    "src": "https://icongr.am/devicon/css3-original-wordmark.svg?size=128&color=currentColor",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg",
     "alt": "logo css 3"
   },
   {
-    "src": "https://icongr.am/devicon/javascript-original.svg?size=128&color=currentColor",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
     "alt": "logo javascript"
   },
   {
-    "src": "https://icongr.am/devicon/react-original-wordmark.svg?size=128&color=currentColor",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg",
     "alt": "logo react"
   },
   {
-    "src": "https://icongr.am/devicon/html5-original-wordmark.svg?size=128&color=currentColor",
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg",
     "alt": "logo html 5"
+  },
+  {
+    "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg",
+    "alt": "logo angular"
   }
-]
+] 

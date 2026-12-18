@@ -7,8 +7,7 @@ export default function Navbar() {
       <ul className={style.navbarList}>
         <li>
           <Link
-            to="about-container
-					"
+            to="about-container"
             smooth={true}
             duration={600}
             offset={-50}

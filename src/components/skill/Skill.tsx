@@ -3,7 +3,7 @@ type SkillsType = {
 	alt: string;
 };
 
-export default function Skill({ skill }: { skill: SkillsType }) {
+export default function Skill({ skill } : { skill: SkillsType }) {
 	return (
 		<li>
 			<img src={skill.src} alt={skill.alt} />

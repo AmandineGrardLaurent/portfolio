@@ -4,8 +4,8 @@ import cards from "./assets/data/data.json";
 import Navbar from "./components/navbar/Navbar";
 import Footer from "./components/footer/Footer";
 import cvPDF from "./assets/pdf/Amandine GRARD-LAURENT - Curriculum Vitae.pdf";
-import skillsFront from "../src/assets/data/skills-front.json";
-import skillsBack from "../src/assets/data/skills-back.json";
+import skillsFront from "./assets/data/skills-front.json";
+import skillsBack from "./assets/data/skills-back.json";
 import Skill from "./components/skill/Skill";
 import profil from "./assets/image/photo_profil.jpg";
 
@@ -25,7 +25,7 @@ function App() {
             <div className="typewriter-container">
               <div className="typewriter">
                 <h1>Amandine Grard-Laurent</h1>
-                <h2 className="title">Développeur Web</h2>
+                <h2 className="title">Développeuse Web</h2>
               </div>
             </div>
           </section>
@@ -35,67 +35,60 @@ function App() {
               <div className="container-text-profil">
                 <h2>A PROPOS</h2>
                 <p className="text-profil">
-                  Bienvenue sur mon portfolio : ici, pas de discours formaté,
-                  juste mes projets, mes compétences, et un aperçu de mon
-                  univers. Si vous aimez les profils atypiques, les idées
-                  originales et la bonne humeur avec un peu d'humour, on devrait
-                  bien s’entendre !
-                  <br />
-                  <br />
-                  Je m'appelle Amandine et je suis une développeuse web
-                  passionnée et curieuse, j’ai troqué ma pince à bijoux pour un
-                  clavier, après plusieurs années à façonner des créations
-                  uniques en tant qu’artisan bijoutière joaillière. Diplômée de
-                  la Wild Code School, j’ai récemment validé le titre
-                  professionnel RNCP « Développeuse Web et Web Mobile » (Bac+2)
-                  et désormais je suis une formation de concepteur développeur
-                  Java/Python au sein de l'académie FMS
-                  (FacultiesMultiServices).
-                  <br />
-                  <br />
-                  Entre artisanat et développement web, j’ai appris à allier
-                  créativité, rigueur et sens du détail — que ce soit pour polir
-                  un bijou ou débuguer une application (et parfois, ça brille
-                  dans les deux cas !). Pendant ma formation, j’ai travaillé sur
-                  des projets front-end (HTML, CSS, JavaScript, React) et
-                  back-end (Node.js, Express.js, MySQL), avec la méthode
-                  Agile/Scrum. Mon stage chez IOAyoub m’a permis de découvrir
-                  Next.js et Tailwind CSS, et de mettre les mains dans le code
-                  sur des projets concrets.
-                  <br />
-                  <br />
-                  Toujours partante pour relever de nouveaux défis, j’adore
-                  explorer, apprendre, et apporter des solutions originales. Je
-                  m’investis à 100 % dans chaque projet, avec une bonne dose de
-                  bonne humeur, un esprit d’équipe solide, et l’envie de faire
-                  plaisir à l’utilisateur. Mon objectif : rejoindre une équipe
-                  dynamique et innovante, continuer à progresser, partager mon
-                  enthousiasme et, qui sait, glisser une touche créative (et un
-                  sourire) dans chaque ligne de code.
-                  <br />
-                  <br />
-                  Au plaisir d’échanger et de construire ensemble de belles
-                  solutions !
-                  <br />
-                  <br />
-                  <blockquote>
-                    Il n’y a point de génie sans un grain de folie…
-                    <cite>Aristote</cite>
-                  </blockquote>
-                </p>
+                    Bienvenue sur mon portfolio : ici, pas de discours formaté,
+                    juste mes projets, mes compétences et un aperçu de mon univers. Si
+                    vous aimez les profils atypiques, les idées originales et la bonne
+                    humeur avec un brin d’humour, vous êtes au bon endroit !
+                    <br />
+                    <br />
+                    Je m’appelle Amandine et je suis développeuse web passionnée et
+                    curieuse. J’ai troqué ma pince à bijoux pour un clavier après
+                    plusieurs années à façonner des créations uniques en tant
+                    qu’artisane bijoutière-joaillière. Diplômée de la Wild Code School,
+                    j’ai validé le titre professionnel RNCP « Développeuse Web et Web
+                    Mobile » (Bac+2) et je poursuis aujourd’hui une formation de
+                    conceptrice développeuse Java/Python en alternance au sein de
+                    l’académie FMS (Faculties Multi Services).
+                    <br />
+                    <br />
+                    Entre artisanat et développement, j’ai appris à allier créativité,
+                    rigueur et sens du détail — que ce soit pour polir un bijou ou
+                    débuguer une application (et parfois, ça brille dans les deux cas !).
+                    Lors de ma formation initiale, j’ai travaillé sur des projets
+                    front-end (HTML, CSS, JavaScript, React) et back-end (Node.js,
+                    Express.js, MySQL) en méthode Agile/Scrum, puis mon stage chez
+                    IOAyoub m’a permis de pratiquer Next.js et Tailwind CSS sur des cas
+                    concrets. Aujourd’hui, j’élargis mon stack avec Angular côté
+                    front-end, ainsi que Python, Django et Spring Boot côté back-end.
+                    <br />
+                    <br />
+                    Toujours partante pour explorer, apprendre et tester de nouvelles
+                    idées, je partage ici le fil de mon évolution et les projets qui me
+                    tiennent à cœur, avec l’envie de créer des interfaces utiles,
+                    soignées et d’y glisser une touche créative (et un sourire) dans
+                    chaque ligne de code.
+                    <br />
+                    <br />
+                    Bonne visite !
+                  </p>
 
-                <button type="button" className="button">
-                  <a
-                    href={cvPDF}
-                    target="_self"
-                    rel="noopener noreferrer"
-                    download
-                  >
-                    Télécharger le CV
-                  </a>
-                </button>
+                <blockquote className="text-profil">
+                  Il n’y a point de génie sans un grain de folie…
+                  <cite> Aristote</cite>
+                </blockquote>
+
+                <a
+                  href={cvPDF}
+                  className="button"
+                  target="_self"
+                  rel="noopener noreferrer"
+                  download
+                >
+                  Télécharger le CV
+                </a>
               </div>
             </section>
+
             <section className="my_skills-container">
               <h2>SKILLS</h2>
               <div>
@@ -115,6 +108,7 @@ function App() {
                 </ul>
               </div>
             </section>
+
             <section className="my_projects-container">
               <h2>MES PROJETS</h2>
               <div className="container-video">
@@ -123,6 +117,7 @@ function App() {
                 ))}
               </div>
             </section>
+
             <section className="contact-container">
               <h2>CONTACT</h2>
               <div className="contact-list">
@@ -244,12 +239,14 @@ function App() {
                       LinkedIn
                     </a>
                   </li>
-
-                  <button type="button">
-                    <a href="mailto:a.grard.laurent08@gmail.com">
+                  <li>
+                    <a
+                      href="mailto:a.grard.laurent08@gmail.com"
+                      className="button"
+                    >
                       Envoyez-moi un email : ici
                     </a>
-                  </button>
+                  </li>
                 </ul>
               </div>
             </section>
